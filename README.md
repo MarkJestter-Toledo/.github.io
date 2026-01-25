@@ -1,4 +1,4 @@
-# 👋 Hi, I'm [Your Name]
+# 👋 Hi, I'm Mark Jestter Toledo
 
 💻 Software Tester | QA Engineer | Quality Advocate  
 🔍 Passionate about breaking things to make better products
@@ -6,11 +6,11 @@
 ---
 
 ## 🧪 About Me
-I’m a software tester with experience in ensuring product quality through **manual and automated testing**. I enjoy finding edge cases, improving test coverage, and collaborating with developers to ship reliable software.
+I’m a software tester with 6 years experience in ensuring product quality through **manual and automated testing**. I enjoy finding edge cases, improving test coverage, and collaborating with developers to ship reliable software.
 
 - 🧠 Strong understanding of SDLC & STLC
 - 🐞 Experienced in defect tracking and root cause analysis
-- 🤝 Comfortable working in Agile / Scrum teams
+- 🤝 Comfortable working in Agile / Waterfall Methodologies
 
 ---
 
@@ -53,7 +53,7 @@ I’m a software tester with experience in ensuring product quality through **ma
 ---
 
 ## 📫 Connect With Me
-- 💼 LinkedIn: [your-link]
-- 📧 Email: your@email.com
+- 💼 LinkedIn: https://www.linkedin.com/in/mark-jestter-toledo-47835a178/
+- 📧 Email: aeristoledo06@gmail.com
 
 ⭐ Always curious. Always testing. Always improving.
